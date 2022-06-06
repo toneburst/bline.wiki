@@ -1,5 +1,15 @@
 # Background
 
-Bline is an acid-style parametric bassline sculptor inspired by the "Topographic Drum Sequencer" concept developed by Mutable Instruments and initially used in their [Anushri](https://mutable-instruments.net/archive/anushri/manual/) DIY synthesiser, later forming the basis of their [Grids](https://mutable-instruments.net/modules/grids/) Eurorack module.
+Bline is an acid-style parametric bassline sculptor inspired by the "Topographic Drum Sequencer" concept developed by Mutable Instruments and initially used in their [Anushri](https://mutable-instruments.net/archive/anushri/manual/) DIY synthesiser, later forming the basis of their [Grids](https://mutable-instruments.net/modules/grids/) Eurorack-format module.
+
+It takes the form of a Lua Script for the Norns Sound Computer platform by Monome, and will run on an original Norns, the DIY Norns Shield or Fates hardware.
+
+Bline creates bassline patterns which can be played by standalone MIDI hardware or virtual-instrument Roland TB-303 emulators.
+
+Patterns are created in realtime based on values looked up from a hard-coded dictionary of random values. A number of parameters are provided to shape and transform the resulting patterns.
+
+Importantly, generated patterns are not random! The same parameter values will produce the same patterns. Small changes to parameters will produce small changes in the resulting pattern.
+
+## The Topographic Sequencer Concept 
 
 
