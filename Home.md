@@ -8,10 +8,12 @@ Bline creates bassline patterns which can be played by standalone hardware or vi
 
 Patterns are created in realtime based on values looked up from a hard-coded dictionary of random values. A number of parameters are provided to shape and transform the resulting patterns.
 
-When developing the script, I wanted to following
+In developing the script, I was working towards fulfilling the following requirements:
 
 - Generated patterns should not be random! The same parameter values should always produce the same patterns
 - Small changes to parameters will produce small changes in the resulting pattern, larger parameter changes will produce more extreme changes in output
+- Parameters should be easy to understand, and easily "performable"
+- The most important parameters of the script should be exposed in a simple user interface on the Norns display
 
 ## The Topographic Sequencer Concept 
 
