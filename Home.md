@@ -15,6 +15,15 @@ In developing the script, I was working towards fulfilling the following require
 - Parameters should be easy to understand, and easily "performable"
 - The most important parameters of the script should be exposed in a simple user interface on the Norns display
 
-## The Topographic Sequencer Concept 
+## The Topographic Sequencer Concept
+
+The basic concept underpinning Bline (and borrowed from Anushri/Grid) is that of a matrix of "pattern nodes". Nodes are arranged in a notional 2-dimensional 5x5 grid. Think of it like a map - a pattern map.
+
+Each of the 25 nodes consists of a 16-step note pattern.
+
+Parameters are provided to set the coordinates of an imaginary point on the map.
+
+At each sequencer step, the script looks up the values for the current step in the 4 pattern nodes around the selected coordinates. It then blends these values based on the distance to each of the nodes. The result is a continuous, navigable "pattern space", where patterns  morph smoothly in 2 dimensions.
+
 
 
