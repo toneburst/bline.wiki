@@ -23,7 +23,11 @@ Each of the 25 nodes consists of a 16-step note pattern.
 
 Parameters are provided to set the coordinates of an imaginary point on the map.
 
-At each sequencer step, the script looks up the values for the current step in the 4 pattern nodes around the selected coordinates. It then blends these values based on the distance to each of the nodes. The result is a continuous, navigable "pattern space", where patterns  morph smoothly in 2 dimensions.
+At each sequencer step, the script looks up the values for the current step in the 4 pattern nodes around the selected coordinates.
+
+It then blends these values based on the distance to each of the nodes.
+
+The result is a continuous, navigable "pattern space", where patterns  morph smoothly in 2 dimensions.
 
 
 
