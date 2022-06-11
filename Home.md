@@ -100,7 +100,7 @@ There’s another issue, though, that rather lets me off the hook here.
 
 I began to feel (conveniently) that I didn’t want Bline to turn into a kind of “morphing best-of” compilation of classic 303 basslines. 
 
-While I had some concerns around copyright issues, it was mainly that I wanted using the script to be an exploratory process, and I felt that the sudden emergence of the something by Daft Punk (for example) would be an unnecessary distraction.
+While I had some concerns around copyright issues, it was mainly that I wanted using the script to be an exploratory process, and I felt that the sudden emergence of part of “Da Funk” by Daft Punk (for example) would be an unnecessary distraction.
 
 
 
