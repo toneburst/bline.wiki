@@ -92,6 +92,16 @@ Machine-learning-derived analysis techniques were then used to sort the resultin
 
 Lacking Emilie’s theoretical background in computer science, I’m unclear on what basis “similarity” is defined in this context, and this aspect of the MI product’s development doesn’t appear to be documented, unfortunately.
 
+My first thought was to attempt the same for Bline - ie transcribe 25 of the many published “famous acid patterns”, and attempt to apply the same mathematical voodoo to create an equivalent bassline pattern-map.
+
+Unfortunately, I didn’t have the first idea where to start, in terms of analysing and sorting this initial data.
+
+There’s another issue, though, that rather lets me off the hook here.
+
+I began to feel (conveniently) that I didn’t want Bline to turn into a kind of “morphing best-of” compilation of classic 303 basslines. 
+
+While I had some concerns around copyright issues, it was mainly that I wanted using the script to be an exploratory process, and I felt that the sudden emergence of the something by Daft Punk (for example) would be an unnecessary distraction.
+
 
 
 
