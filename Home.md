@@ -38,9 +38,19 @@ In the original MI implementation, each pattern node consists of 4 "channels", e
 1. High-hat
 1. Accent
 
-Data for each channel was extracted from an analysis of iconic drum patterns. The clever bit is that, rather than the step values for a given channel representing simple binary on/off switches, the pattern is actually encoded as a series of _probabilities_ that a drum will be triggered on that channel/step. This allows for a threshold value to be set, which can be compared against the probability values encoded in the node. Probabilities above the threshold value will cause the drum to be triggered, thus changing the threshold allows changing the _density_ of the played-back pattern, from completely silent at one end of the scale, to a trigger on every step at the other.
+Data for each channel was extracted from an analysis of iconic drum patterns.
+
+The clever bit is that, rather than the step values for a given channel representing simple binary on/off switches, the pattern is actually encoded as a series of _probabilities_ that a drum will be triggered on that channel/step.
+
+This allows for a threshold value to be set, which can be compared against the probability values encoded in the node. Probabilities above the threshold value will cause the drum to be triggered, thus changing the threshold allows changing the _density_ of the played-back pattern, from completely silent at one end of the scale, to a trigger on every step at the other.
 
 This probability-based setup is what allows pattern-morphing to happen. Because probability values are numbers rather than binary on/off switches, they can be interpolated between nodes.
 
 ## Bline Pattern Node Channels
+
+While The purpose of MIs “Topographic Sequencer” is to create 3-channel (plus accent) trigger patterns to trigger drum sounds, the requirements for blind’s implementation of the concept were slightly different.
+
+To determine how many channels would be required for each pattern, and what kind of data was required, the best approach seemed to be to look at the parameters that defined a step on the original Roland TB-303 sequencer.
+
+It turns out the 303 sequencer is somewhat eccentric in operation, compared to more recent step-sequencer type devices.
 
