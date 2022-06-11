@@ -29,5 +29,15 @@ It then blends these values based on the distance to each of the nodes.
 
 The result is a continuous, navigable "pattern space", where patterns  morph smoothly in 2 dimensions.
 
+## Pattern Channels
+
+In the original MI implementation, each pattern node consists of 4 "channels", each consisting of 32 steps -
+
+* Bass drum
+* Snare drum
+* High-hat
+* Accent
+
+## Bline Channel Types
 
 
