@@ -84,6 +84,10 @@ For _Type 2_ channels, the simplest approach is simply to use the (quantised) we
 
 Simple is often best (and I’m not a great coder), so that’s what I decided to do!
 
+Incidentally, it might be argued that Note and Octave could be combined to produce an absolute note index, thus eliminating the need for one of the 5 channels. 
+
+However, I felt that keeping them separate would allow for much more variety in the generated pitch sequences when combined with the additional channel parameters detailed in the “Extending Grids” section below.
+
 ## Bline vs. Anushri/Grids: Data Sources & Node-Sorting
 
 As mentioned above, the pattern data Emilie used in Anushri (later re-used in Grids), was derived from a corpus of MIDI drum patterns.
@@ -101,6 +105,16 @@ There’s another issue, though, that rather lets me off the hook here.
 I began to feel (conveniently) that I didn’t want Bline to turn into a kind of “morphing best-of” compilation of classic 303 basslines. 
 
 While I had some concerns around copyright issues, it was mainly that I wanted using the script to be an exploratory process, and I felt that the sudden emergence of part of “Da Funk” by Daft Punk (for example) would be an unnecessary distraction.
+
+With that in mind, filling the patterns with random values seemed like the simplest and best solution.
+
+To increase the variety of patterns available, and the chances of “happy accidents” (and because I’m lazy, and poor at maths), no attempt was made to sort the nodes in any way.
+
+I may attempt some kind of 2D sort in the future, but for the moment, the random values seem to produce quite nice results.
+
+## Extending Grids: Additional Parameters
+
+To compensate for the inherently unmusical nature of the random number-based pattern-generation method used, I thought of implementing a number of additional channel parameters, to 
 
 
 
