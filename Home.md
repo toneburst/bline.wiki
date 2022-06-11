@@ -52,5 +52,14 @@ While The purpose of MIs “Topographic Sequencer” is to create 3-channel (plu
 
 To determine how many channels would be required for each pattern, and what kind of data was required, the best approach seemed to be to look at the parameters that defined a step on the original Roland TB-303 sequencer.
 
-It turns out the 303 sequencer is somewhat eccentric in operation, compared to more recent step-sequencer type devices.
+It turns out the 303 sequencer is somewhat eccentric in operation, compared to more recent step-sequencer type devices. Specifically, the way step-length is defined separately from pitch and other properties (a feature shared with the 303s near-contemporary MC-202) seemed to many particularly counter-intuitive. Emulating it would also complicate the sequencer logic considerably, so I elected to use a more conventional fixed step-length instead.
+
+The remaining step properties are:
+
+1. Note
+1. Octave
+1. Accent
+1. Slide
+1. Rest
+1. Tie
 
