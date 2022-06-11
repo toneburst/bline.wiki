@@ -78,11 +78,13 @@ Looking at the channel list above, it’s evident that the type of data that nee
 1. Binary on/off type (Accent/Slide/Rest)
 1. Integer (number) (Note/Octave)
 
-_Type 1_ channels can be implemented using data representing trigger probabilities, compared against a threshold value, as described above.
+_Type 1_ channels can be implemented using data representing trigger probabilities, compared against a threshold value set by a “Density” parameter, as described above.
 
 For _Type 2_ channels, the simplest approach is simply to use the (quantised) weighted blend of 4 step values (equivalent to probability values in _Type 1_ channels) directly as note/octave values, allowing these properties to be smoothly interpolated when navigating “pattern space”.
 
 Simple is often best (and I’m not a great coder), so that’s what I decided to do!
+
+For this channel type, a “Density” parameter doesn’t make sense, but more data is processed in other ways (primarily by the Quantiser module, see below) before eventually appearing at the output.
 
 Incidentally, it might be argued that Note and Octave could be combined to produce an absolute note index, thus eliminating the need for one of the 5 channels. 
 
