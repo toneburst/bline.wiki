@@ -84,5 +84,8 @@ For _Type 2_ channels, the simplest approach is simply to use the (quantised) we
 
 Simple is often best (and I’m not a great coder), so that’s what I decided to do!
 
+## Bline vs. Anushri/Grids: data Sources & Node-Sorting
+
+Aa
 
 
