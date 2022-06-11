@@ -63,3 +63,7 @@ The remaining step properties are:
 1. Rest
 1. Tie
 
+I decided to add node channels for all these properties, with the exception of _tie_.
+
+Since a tie is effectively the same as a _slide_ to the same note, I decided not to add channels for both slides and ties. I’ve had various ideas about implementing note-tie, but haven’t settled on a method that really makes sense, from a usability perspective. Something for the _to-do_ list.
+
