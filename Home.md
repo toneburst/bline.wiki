@@ -48,11 +48,13 @@ This probability-based setup is what allows pattern-morphing to happen. Because 
 
 ## Bline Pattern Node Channels
 
-While The purpose of MIs “Topographic Sequencer” is to create 3-channel (plus accent) trigger patterns to trigger drum sounds, the requirements for blind’s implementation of the concept were slightly different.
+While The purpose of MIs “Topographic Sequencer” is to create 3-channel (plus accent) trigger patterns to trigger drum sounds, the requirements for bline’s implementation of the concept were slightly different.
 
-To determine how many channels would be required for each pattern, and what kind of data was required, the best approach seemed to be to look at the parameters that defined a step on the original Roland TB-303 sequencer.
+To determine how many channels would be required for each pattern, and what kind of data needed to be generated, the best approach seemed to be to look at the parameters that defined a step on the original Roland TB-303 sequencer.
 
-It turns out the 303 sequencer is somewhat eccentric in operation, compared to more recent step-sequencer type devices. Specifically, the way step-length is defined separately from pitch and other properties (a feature shared with the 303s near-contemporary MC-202) seemed to many particularly counter-intuitive. Emulating it would also complicate the sequencer logic considerably, so I elected to use a more conventional fixed step-length instead.
+It turns out the 303 sequencer is somewhat eccentric in operation, compared to more recent step-sequencer type devices. Specifically, the way step-length is defined separately from pitch and other properties (a feature shared with the 303s near-contemporary MC-202) seemed to many particularly counter-intuitive. 
+
+Emulating it would also complicate the sequencer logic considerably, so I elected to use a more conventional fixed step-length instead.
 
 The remaining step properties are:
 
@@ -65,5 +67,22 @@ The remaining step properties are:
 
 I decided to add node channels for all these properties, with the exception of _tie_.
 
-Since a tie is effectively the same as a _slide_ to the same note, I decided not to add channels for both slides and ties. I’ve had various ideas about implementing note-tie, but haven’t settled on a method that really makes sense, from a usability perspective. Something for the _to-do_ list.
+Since a tie is effectively the same as a _slide to the same note_, I decided not to add channels for both slides and ties.
+
+I’ve had various ideas about implementing note-tie, but haven’t settled on a method that really makes sense, from a usability perspective. Something for the _to-do_ list.
+
+## Bline Channel Types
+
+Looking at the channel list above, it’s evident that the type of data that needs to be produced by each channel is of two types.
+
+1. Binary on/off type (Accent/Slide/Rest)
+1. Integer (number) (Note/Octave)
+
+_Type 1_ channels can be implemented using data representing trigger probabilities, compared against a threshold value, as described above.
+
+For _Type 2_ channels, the simplest approach is simply to use the (quantised) weighted blend of 4 step values (equivalent to probability values in _Type 1_ channels) directly as note/octave values, allowing these properties to be smoothly interpolated when navigating “pattern space”.
+
+Simple is often best (and I’m not a great coder), so that’s what I decided to do!
+
+
 
