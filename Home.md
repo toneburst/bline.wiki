@@ -21,7 +21,7 @@ The basic concept underpinning Bline (and borrowed from Anushri/Grid) is that of
 
 Each of the 25 nodes consists of a 16-step note pattern.
 
-Parameters are provided to set the coordinates of an imaginary point on the map.
+Parameters are provided to set the coordinates of an imaginary point on the pattern map.
 
 At each sequencer step, the script looks up the values for the current step in the 4 pattern nodes around the selected coordinates.
 
@@ -29,15 +29,18 @@ It then blends these values based on the distance to each of the nodes.
 
 The result is a continuous, navigable "pattern space", where patterns  morph smoothly in 2 dimensions.
 
-## Pattern Channels
+## Background: Pattern Channels in MI Anushri/Grids
 
-In the original MI implementation, each pattern node consists of 4 "channels", each consisting of 32 steps -
+In the original MI implementation, each pattern node consists of 4 "channels", each consisting of 32 steps.
 
 1. Bass drum
 1. Snare drum
 1. High-hat
 1. Accent
 
-## Bline Channel Types
+Data for each channel was extracted from an analysis of iconic drum patterns. The clever bit is that, rather than the step values for a given channel representing simple binary on/off switches, the pattern is actually encoded as a series of _probabilities_ that a drum will be triggered on that channel/step. This allows for a threshold value to be set, which can be compared against the probability values encoded in the node. Probabilities above the threshold value will cause the drum to be triggered, thus changing the threshold allows changing the _density_ of the played-back pattern, from completely silent at one end of the scale, to a trigger on every step at the other.
 
+This probability-based setup is what allows pattern-morphing to happen. Because probability values are numbers rather than binary on/off switches, they can be interpolated between nodes.
+
+## Bline Pattern Node Channels
 
