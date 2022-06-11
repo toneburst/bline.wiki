@@ -84,8 +84,14 @@ For _Type 2_ channels, the simplest approach is simply to use the (quantised) we
 
 Simple is often best (and I’m not a great coder), so that’s what I decided to do!
 
-## Bline vs. Anushri/Grids: data Sources & Node-Sorting
+## Bline vs. Anushri/Grids: Data Sources & Node-Sorting
 
-Aa
+As mentioned above, the pattern data Emilie used in Anushri (later re-used in Grids), was derived from a corpus of MIDI drum patterns.
+
+Machine-learning-derived analysis techniques were then used to sort the resulting 25 pattern nodes into a 2D grid where similar patterns appear closer to each other than less-similar ones.
+
+Lacking Emilie’s theoretical background in computer science, I’m unclear on what basis “similarity” is defined in this context, sadly, and this aspect of the MI product’s development doesn’t appear to be documented, unfortunately.
+
+
 
 
