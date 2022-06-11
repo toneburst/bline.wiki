@@ -94,7 +94,7 @@ However, I felt that keeping them separate would allow for much more variety in 
 
 As mentioned above, the pattern data Emilie used in Anushri (later re-used in Grids), was derived from a corpus of MIDI drum patterns.
 
-Machine-learning-derived analysis techniques were then used to sort the resulting 25 pattern nodes into a 2D grid where similar patterns appear closer to each other than less-similar ones.
+Machine-learning-derived  were then used to sort the resulting 25 pattern nodes into a 2D grid where similar patterns appear closer to each other than less-similar ones.
 
 Lacking Emilie’s theoretical background in computer science, I’m unclear on what basis “similarity” is defined in this context, and this aspect of the MI product’s development doesn’t appear to be documented, unfortunately.
 
@@ -122,6 +122,6 @@ To compensate for the inherently unmusical nature of the random number-based pat
 * Start-Position Offset
 * Coordinate Freeze
 
-
+I will detail the exact operation of these parameters, and all the others in another section of this Wiki. Suffice to say at this point that they considerably expand the potential for carving out (or discovering) usable Bassline patterns within all this randomness.
 
 
