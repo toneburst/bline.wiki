@@ -33,10 +33,10 @@ The result is a continuous, navigable "pattern space", where patterns  morph smo
 
 In the original MI implementation, each pattern node consists of 4 "channels", each consisting of 32 steps -
 
-* Bass drum
-* Snare drum
-* High-hat
-* Accent
+1. Bass drum
+1. Snare drum
+1. High-hat
+1. Accent
 
 ## Bline Channel Types
 
