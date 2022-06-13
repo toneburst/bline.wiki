@@ -21,10 +21,10 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
 
 1. Global
    * Top line
-      * LEN
-      * OFS
+      * X: X Coordinate
+      * Y: Y Coordinate
    * Bottom line
-      * blah
-      * blah
+      * LEN: Loop length
+      * RND: Amount of per-step random coordinate offset to apply
 
 
