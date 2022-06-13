@@ -4,7 +4,7 @@
 * E2 : Edit Param 1
 * E3 : Edit Param 2
 * K2 : Toggle Param group
-* K3 : Assignablem in Menu (unassigned by default)
+* K3 : Assignable in Menu (unassigned by default)
 
 Not all available parameters are exposed in the UI. Other params can be accessed from the Norns Menu and (ideally) mapped to a MIDI controller (details below).
 
