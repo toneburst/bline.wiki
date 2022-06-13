@@ -118,14 +118,14 @@ I may attempt some kind of 2D sort in the future, but for the moment, the random
 
 To compensate for the inherently unmusical nature of the random number-based pattern-generation method used, I implemented a number of additional channel parameters. They were all pretty easy to add, and I like low-hanging fruit, when it comes to coding.
 
-#### Pattern-Length
+### Pattern-Length
 
 Allowing independent lengths for the channel patterns makes possible poly-metric 
 
-#### Start-Position Offset
+### Start-Position Offset
 
 
-#### Coordinate Freeze
+### Coordinate Freeze
 
 I will detail the exact operation of these parameters, and all the others in another section of this Wiki. Suffice to say at this point that they considerably expand the potential for carving out (or discovering) usable Bassline patterns within all this randomness.
 
