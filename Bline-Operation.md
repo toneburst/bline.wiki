@@ -10,6 +10,8 @@ Not all available parameters are exposed in the UI. Other params can be accessed
 
 ### UI Pages And Parameters
 
+Here is a brief rundown of the parameters exposed on the Bline screen UI pages. There's a lot of repetition, but I've included all parameters for the sake of completeness.
+
 1. Overview
     * This page shows a preview of the current state of the 5 patterns, and a visualisation of the current XY position on the Pattern Map. E2 and E3 set X and Y coordinates (not shown numerically). K2 is inactive on this page
 
