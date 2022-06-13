@@ -14,7 +14,7 @@ Not all available parameters are exposed in the UI. Other params can be accessed
     * This page shows a preview of the current state of the 5 patterns, and a visualisation of the current XY position on the Pattern Map. E2 and E3 set X and Y coordinates (not shown numerically). K2 is inactive on this page
 
 1. Global
-   * Tope line
+   * Top line
       * LEN
       * OFS
    * Bottom line
