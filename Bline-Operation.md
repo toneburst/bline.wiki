@@ -8,6 +8,10 @@
 
 Not all available parameters are exposed in the UI. Other params can be accessed from the Norns Menu and (ideally) mapped to a MIDI controller (details below).
 
+### Bline Display Parameter Page Anatomy
+
+placeholder
+
 ### UI Pages And Parameters
 
 Here is a brief rundown of the parameters exposed on the Bline screen UI pages. There's a lot of repetition, but I've included all parameters for the sake of completeness.
