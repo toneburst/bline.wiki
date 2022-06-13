@@ -24,13 +24,13 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
      * X: X Coordinate
      * Y: Y Coordinate
    * Bottom line
-     * LEN: Loop length. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
+     * RST: Master Reset. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
      * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-step (see below)
 1. NOTES
    * Top line
      * ROT: Note-rotate. Pregressively invert note values, such that high notes become low, and low notes become high. At mid value, only the root note of the current scale is heard
      * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
    * Bottom line
-     * LEN: Pattern length
+     * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
