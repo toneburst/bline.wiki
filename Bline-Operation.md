@@ -10,9 +10,8 @@ Not all available parameters are exposed in the UI. Other params can be accessed
 
 ### UI Pages And Parameters
 
-1. Page 1: Overview
-> 1. param 1
-> 1. param 2
-> 1. param 3
-> 1. param 4
+1. Overview
+> This page shows a preview of the current state of the 5 patterns, and a visualisation of the current XY position on the Pattern Map. E2 and E3 set X and Y coordinates (not show numerically on this page). K2 is inactive on this page
+1. Global
+
 
