@@ -16,15 +16,21 @@ placeholder
 
 Here is a brief rundown of the parameters exposed on the Bline screen UI pages. There's a lot of repetition, but I've included all parameters for the sake of completeness.
 
-1. Overview
+1. OVERVIEW
     * This page shows a preview of the current state of the 5 patterns, and a visualisation of the current XY position on the Pattern Map. E2 and E3 set X and Y coordinates (not shown numerically). K2 is inactive on this page
 
-1. Global
+1. GLOBAL
    * Top line
-      * X: X Coordinate
-      * Y: Y Coordinate
+     * X: X Coordinate
+     * Y: Y Coordinate
    * Bottom line
-      * LEN: Loop length. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
-      * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-step (see below)
-
+     * LEN: Loop length. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
+     * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-step (see below)
+1. NOTES
+   * Top line
+     * ROT: Note-rotate
+     * RND: 
+   * Bottom line
+     * LEN: Pattern length
+     * OFS: Pattern offset
 
