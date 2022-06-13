@@ -116,7 +116,7 @@ I may attempt some kind of 2D sort in the future, but for the moment, the random
 
 ## Extending Grids: Additional Parameters
 
-To compensate for the inherently unmusical nature of the random number-based pattern-generation method used, I thought of implementing a number of additional channel parameters.
+To compensate for the inherently unmusical nature of the random number-based pattern-generation method used, I implemented a number of additional channel parameters.
 
 * Pattern-Length
 * Start-Position Offset
