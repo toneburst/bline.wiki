@@ -25,6 +25,6 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
       * Y: Y Coordinate
    * Bottom line
       * LEN: Loop length. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
-      * RND: Amount of per-step random coordinate offset to apply
+      * RND: Scale of per-step random coordinate offset (jitter/chaos)
 
 
