@@ -104,5 +104,5 @@ Settings for the rest channel.
 
 This page contains settings for Bline's Quantiser module.
 
-[[https://github.com/toneburst/bline/blob/main/screenshots/page_08_quantise.png]]
+[[https://github.com/toneburst/bline/blob/main/screenshots/page_08_quantiser.png]]
 
