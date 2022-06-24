@@ -20,6 +20,9 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
     * This page shows a preview of the current state of the 5 patterns, and a visualisation of the current XY position on the Pattern Map. E2 and E3 set X and Y coordinates (not shown numerically). K2 is inactive on this page
 
 1. GLOBAL
+
+[page_01_overview.png](https://github.com/toneburst/bline/blob/main/screenshots/page_01_overview.png)
+
    * Top line
      * X: X Coordinate
      * Y: Y Coordinate
