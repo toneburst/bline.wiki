@@ -68,7 +68,7 @@ Settings for the accent channel.
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_05_accent.png]]
 
    * Top line
-     * DEN: Density of accent triggers
+     * DEN: Density of accent triggers. Higher values produce more triggers
      * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
    * Bottom line
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
@@ -81,7 +81,20 @@ Settings for the slide channel.
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_06_slide.png]]
 
    * Top line
-     * DEN: Density of slide triggers
+     * DEN: Density of slide triggers. Higher values produce more triggers
+     * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
+   * Bottom line
+     * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
+     * OFS: Pattern offset
+
+#### 7. REST
+
+Settings for the rest channel.
+
+[[https://github.com/toneburst/bline/blob/main/screenshots/page_06_slide.png]]
+
+   * Top line
+     * DEN: Density of rest steps. Higher values produce more rests (ie fewer notes - so in that sense this this control works in the opposite way to the accent and slide channels
      * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
    * Bottom line
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
