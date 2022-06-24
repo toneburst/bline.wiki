@@ -33,7 +33,7 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
      * RST: Master Reset. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
      * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-channel (see below)
 
-3. NOTES
+3. NOTE
 
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_03_note.png]]
 
