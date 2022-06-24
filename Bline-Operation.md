@@ -22,7 +22,7 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
 
    * This page shows a preview of the current state of the 5 patterns, and a visualisation of the current XY position on the Pattern Map. E2 and E3 set X and Y coordinates (not shown numerically). K2 is inactive on this page
 
-1. GLOBAL
+2. GLOBAL
 
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_02_global.png]]
 
@@ -32,7 +32,7 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
    * Bottom line
      * RST: Master Reset. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
      * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-channel (see below)
-1. NOTES
+3. NOTES
    * Top line
      * ROT: Note-rotate. Progressively invert note values, such that high notes become low, and low notes become high. At mid value, only the root note of the current scale is heard
      * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
