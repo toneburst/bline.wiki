@@ -28,7 +28,7 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
      * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-channel (see below)
 1. NOTES
    * Top line
-     * ROT: Note-rotate. Pregressively invert note values, such that high notes become low, and low notes become high. At mid value, only the root note of the current scale is heard
+     * ROT: Note-rotate. Progressively invert note values, such that high notes become low, and low notes become high. At mid value, only the root note of the current scale is heard
      * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
    * Bottom line
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
