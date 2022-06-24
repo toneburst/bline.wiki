@@ -21,7 +21,7 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
 
 1. GLOBAL
 
-[page_01_overview.png](https://github.com/toneburst/bline/blob/main/screenshots/page_01_overview.png)
+[[https://github.com/toneburst/bline/blob/main/screenshots/page_01_overview.png]]
 
    * Top line
      * X: X Coordinate
