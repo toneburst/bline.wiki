@@ -49,7 +49,7 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_04_octave.png]]
 
    * Top line
-     * ROT: Note-rotate. Progressively invert note values, such that high notes become low, and low notes become high. At mid value, only the root note of the current scale is heard
+     * ROT: Octave-rotate. Progressively invert octave values, such that high octaves become low, and low octaves become high. At mid value, only the centre octave is output
      * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
    * Bottom line
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
