@@ -68,7 +68,20 @@ Settings for the accent channel.
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_05_accent.png]]
 
    * Top line
-     * ROT: Octave-rotate. Progressively invert octave values, such that high octaves become low, and low octaves become high. At mid value, only the centre octave is output
+     * DEN: Density of accent triggers
+     * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
+   * Bottom line
+     * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
+     * OFS: Pattern offset
+
+#### 6. SLIDE
+
+Settings for the accent channel.
+
+[[https://github.com/toneburst/bline/blob/main/screenshots/page_06_slide.png]]
+
+   * Top line
+     * DEN: Density of slide triggers
      * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
    * Bottom line
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
