@@ -94,7 +94,7 @@ Settings for the rest channel.
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_06_slide.png]]
 
    * Top line
-     * DEN: Density of rest steps. Higher values produce more rests (ie fewer notes - so in that sense this this control works in the opposite way to the accent and slide channels
+     * DEN: Density of rest steps. Higher values produce more rests (ie fewer notes - so in that sense this this control works in the opposite way to the accent and slide channels)
      * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
    * Bottom line
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
