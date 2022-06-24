@@ -76,7 +76,7 @@ Settings for the accent channel.
 
 #### 6. SLIDE
 
-Settings for the accent channel.
+Settings for the slide channel.
 
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_06_slide.png]]
 
