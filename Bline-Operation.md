@@ -35,7 +35,7 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
 
 3. NOTES
 
-[[https://github.com/toneburst/bline/blob/main/screenshots/page_03_notes.png]]
+[[https://github.com/toneburst/bline/blob/main/screenshots/page_03_note.png]]
 
    * Top line
      * ROT: Note-rotate. Progressively invert note values, such that high notes become low, and low notes become high. At mid value, only the root note of the current scale is heard
