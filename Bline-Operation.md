@@ -25,7 +25,7 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
      * Y: Y Coordinate
    * Bottom line
      * RST: Master Reset. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
-     * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-step (see below)
+     * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-channel (see below)
 1. NOTES
    * Top line
      * ROT: Note-rotate. Pregressively invert note values, such that high notes become low, and low notes become high. At mid value, only the root note of the current scale is heard
