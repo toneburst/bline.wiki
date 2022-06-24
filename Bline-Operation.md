@@ -108,32 +108,32 @@ This page contains settings for Bline's Quantiser module.
 
 * Top line
      * SCL: Scale. 24 scales borrowed from Mutable Instruments
-          Chromatic
-Ionian
-Dorian
-Phrygian
-Lydian
-Mixolydian
-Aeolian Minor
-Locrian
-Blues Major
-Blues Minor
-Pentatonic Major
-Pentatonic Minor
-Raga Bhiarav
-Raga Shri
-Raga Rupatavi
-Raga Todi
-Raga Kaafi
-Raga Meg
-Raga Malkauns
-Raga Deepak
-Folkish
-Japanese
-Gamelan
-Whole Tone
-     * RND: Scale coordinate randomisation. This value attenuates the Master RND amount set on the GLOBAL page, so high values will have no effect if master RND is set to 0
+          * Chromatic
+          * Ionian
+          * Dorian
+          * Phrygian
+          * Lydian
+          * Mixolydian
+          * Aeolian Minor
+          * Locrian
+          * Blues Major
+          * Blues Minor
+          * Pentatonic Major
+          * Pentatonic Minor
+          * Raga Bhiarav
+          * Raga Shri
+          * Raga Rupatavi
+          * Raga Todi
+          * Raga Kaafi
+          * Raga Meg
+          * Raga Malkauns
+          * Raga Deepak
+          * Folkish
+          * Japanese
+          * Gamelan
+          * Whole Tone
+     * SFL: Note-index shuffle. Shuffle the order of the notes within each octave. Generate 16 different variations on the same note pattern
    * Bottom line
-     * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
-     * OFS: Pattern offset
+     * RT: Root note of scale
+     * OCT: Octave-shift
 
