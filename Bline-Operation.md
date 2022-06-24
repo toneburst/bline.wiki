@@ -24,6 +24,8 @@ This page shows a preview of the current state of the 5 patterns, and a visualis
 
 #### 2. GLOBAL
 
+This screen contains global settings for the entire pattern.
+
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_02_global.png]]
 
    * Top line
@@ -35,6 +37,8 @@ This page shows a preview of the current state of the 5 patterns, and a visualis
 
 #### 3. NOTE
 
+This page contains settings for the note channel.
+
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_03_note.png]]
 
    * Top line
@@ -45,6 +49,8 @@ This page shows a preview of the current state of the 5 patterns, and a visualis
      * OFS: Pattern offset
 
 #### 4. OCTAVE
+
+Settings for the octave channel.
 
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_04_octave.png]]
 
