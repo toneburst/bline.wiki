@@ -100,7 +100,7 @@ Settings for the rest channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 7. QUANTISER
+#### 8. QUANTISER
 
 This page contains settings for Bline's Quantiser module.
 
