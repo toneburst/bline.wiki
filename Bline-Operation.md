@@ -91,7 +91,7 @@ Settings for the slide channel.
 
 Settings for the rest channel.
 
-[[https://github.com/toneburst/bline/blob/main/screenshots/page_06_slide.png]]
+[[https://github.com/toneburst/bline/blob/main/screenshots/page_07_rest.png]]
 
    * Top line
      * DEN: Density of rest steps. Higher values produce more rests (ie fewer notes - so in that sense this this control works in the opposite way to the accent and slide channels)
@@ -99,4 +99,10 @@ Settings for the rest channel.
    * Bottom line
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
+
+#### 7. QUANTISER
+
+This page contains settings for Bline's Quantiser module.
+
+[[https://github.com/toneburst/bline/blob/main/screenshots/page_08_quantise.png]]
 
