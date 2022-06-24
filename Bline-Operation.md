@@ -16,13 +16,13 @@ placeholder
 
 Here is a brief rundown of the parameters exposed on the Bline screen UI pages. There's a lot of repetition, but I've included all parameters for the sake of completeness.
 
-1. OVERVIEW
+#### 1. OVERVIEW
 
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_01_overview.png]]
 
    * This page shows a preview of the current state of the 5 patterns, and a visualisation of the current XY position on the Pattern Map. E2 and E3 set X and Y coordinates (not shown numerically). K2 is inactive on this page
 
-2. GLOBAL
+#### 2. GLOBAL
 
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_02_global.png]]
 
@@ -33,7 +33,7 @@ Here is a brief rundown of the parameters exposed on the Bline screen UI pages. 
      * RST: Master Reset. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
      * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-channel (see below)
 
-3. NOTE
+#### 3. NOTE
 
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_03_note.png]]
 
