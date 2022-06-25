@@ -110,28 +110,28 @@ This page contains settings for Bline's Quantiser module.
      * SCL: Scale. 24 scales borrowed from Mutable Instruments
           - 1 Chromatic
           - 2 Ionian
-          - Dorian
-          - Phrygian
-          - Lydian
-          - Mixolydian
-          - Aeolian Minor
-          - Locrian
-          - Blues Major
-          - Blues Minor
-          - Pentatonic Major
-          - Pentatonic Minor
-          - Raga Bhiarav
-          - Raga Shri
-          - Raga Rupatavi
-          - Raga Todi
-          - Raga Kaafi
-          - Raga Meg
-          - Raga Malkauns
-          - Raga Deepak
-          - Folkish
-          - Japanese
-          - Gamelan
-          - Whole Tone
+          - 3 Dorian
+          - 4 Phrygian
+          - 5 Lydian
+          - 6 Mixolydian
+          - 7 Aeolian Minor
+          - 8 Locrian
+          - 9 Blues Major
+          - 10 Blues Minor
+          - 11 Pentatonic Major
+          - 12 Pentatonic Minor
+          - 13 Raga Bhiarav
+          - 14 Raga Shri
+          - 15 Raga Rupatavi
+          - 16 Raga Todi
+          - 17 Raga Kaafi
+          - 18 Raga Meg
+          - 19 Raga Malkauns
+          - 20 Raga Deepak
+          - 21 Folkish
+          - 22 Japanese
+          - 23 Gamelan
+          - 24 Whole Tone
      * SFL: Note-index shuffle. Shuffle the order of the notes within each octave. Generate 16 different variations on the same note pattern
 * Bottom line
      * RT: Root note of scale
