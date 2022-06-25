@@ -55,4 +55,7 @@
 
 ## Bline Quantiser
 
+- **Scale**: 24 scales borrowed from Mutable Instruments. Scales
+
+
 ## Bline Output
