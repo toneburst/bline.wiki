@@ -94,7 +94,7 @@ However, I felt that keeping them separate would allow for much more variety in 
 
 As mentioned above, the pattern data Emilie used in Anushri (later re-used in Grids), was derived from a corpus of MIDI drum patterns.
 
-Machine-learning-derived  were then used to sort the resulting 25 pattern nodes into a 2D grid where similar patterns appear closer to each other than less-similar ones.
+Machine-learning-derived techniques were then used to sort the resulting 25 pattern nodes into a 2D grid where similar patterns appear closer to each other than less-similar ones.
 
 Lacking Emilie’s theoretical background in computer science, I’m unclear on what basis “similarity” is defined in this context, and this aspect of the MI product’s development doesn’t appear to be documented, unfortunately.
 
@@ -124,11 +124,15 @@ Allowing independent lengths for the channel patterns makes possible poly-metric
 
 ### Start-Position Offset
 
-Since there is no "intuitively correct" start-point for Bline's Bassline patterns, I added a step-offset parameter for each channel to bring additional variation. There is also an option to offset the start-point of the whole pattern using the *Master Offset* parameter.
+Since there is no "intuitively correct" start-point for Bline's bassline patterns (unlike Anushri/Grids' drum patterns), I added a step-offset parameter for each channel to bring additional variation. There is also an option to offset the start-point of the whole pattern using the *Master Offset* parameter.
 
 ### Coordinate Freeze
 
-Since this also essentially "came for free", I added an option to freeze the XY Position of each channel to "lock in" a particular Note/Octave/Accent etc. sequence while allowing other channels to continue to navigated with the master X and Y coordinate controls. 
+Since this also essentially "came for free", I added an option to freeze the XY Position of each channel to "lock in" a particular Note/Octave/Accent etc. sequence while allowing other channels to continue to respond to the master X and Y coordinate controls.
+
+### Extended Per-Step Randomisation
+
+The Grids Eurorack module features a "Chaos" parameter that adds per-step randomisation. I've included a similar feature in Bline (though from memory, I think it's implemented slightly differently), but have included additional per-channel parameters to scale the master chaos/jitter amount, to allow more control over pattern randomisation.
 
 See subsequent pages of this wiki for more details of all the parameters exposed by the script.
 
