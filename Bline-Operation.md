@@ -108,8 +108,8 @@ This page contains settings for Bline's Quantiser module.
 
 * Top line
      * SCL: Scale. 24 scales borrowed from Mutable Instruments
-          - Chromatic
-          - Ionian
+          (1) Chromatic
+          (1) Ionian
           - Dorian
           - Phrygian
           - Lydian
