@@ -113,34 +113,28 @@ Select output module for pattern notes. Selecting an option will reveal a group 
 
 Parameters for output module selected in *Bline Output* group.
 
-### Bline Synth
+- **Bline Synth**: All parameters operate in 0.0 to 127.0 range.
 
-Parameters for internal emulated Bassline synthesiser. Parameter group available when *Bline Synth* selected as output in *Bline Output*
-All parameters operate in 0.0 to 127.0 range.
+     + **Waveform**: Oscillator waveform. Continuously variable between Square and Sawtooth
+     + **Sub Level**: Mix in a square wave 1 octave down
+     + **Filter Cutoff**: Filter cutoff frequency
+     + **Filter Resonance**: Filter resonance
+     + **Filter Overdrive**
+     + **Filter Envelope**: Amount of filter envelope modulation applied
+     + **Envelope Decay**: Filter envelope decay time for unaccented notes. Accented notes have a fixed decay time equal to the minimum setting for this parameter (approx. 0.3 seconds)
+     + **Accent**: Filter envelope modulation is increased on accented notes. Parameter sets scale of this increase
+     + **Slide Time**: Length of portamento effect on slide notes
+     + **Distortion**: Severity of distortion effect applied to synth output
+     + **Amp**: Output volume
+     + **Pan**: Left <> Right pan position. A value of 64 is central
 
-- **Waveform**: Oscillator waveform. Continuously variable between Square and Sawtooth
-- **Sub Level**: Mix in a square wave 1 octave down
-- **Filter Cutoff**: Filter cutoff frequency
-- **Filter Resonance**: Filter resonance
-- **Filter Overdrive**
-- **Filter Envelope**: Amount of filter envelope modulation applied
-- **Envelope Decay**: Filter envelope decay time for unaccented notes. Accented notes have a fixed decay time equal to the minimum setting for this parameter (approx. 0.3 seconds)
-- **Accent**: Filter envelope modulation is increased on accented notes. Parameter sets scale of this increase
-- **Slide Time**: Length of portamento effect on slide notes
-- **Distortion**: Severity of distortion effect applied to synth output
-- **Amp**: Output volume
-- **Pan**: Left <> Right pan position. A value of 64 is central
+- **MIDI Basic**: Parameters for MIDI output to external device. Parameter group available when *MIDI Basic* selected as output in *Bline Output*. Works best with software or hardware TB-303 emulator, and assumes high MIDI note velocity will trigger an accent effect, and overlapping notes will play in a *mono-legato* style. Other synthesisers many produce interesting results, but polyphonic synths without a mono-legato feature likely won't sound great. 
 
-### MIDI Basic
-
-Parameters for MIDI output to external device. Parameter group available when *MIDI Basic* selected as output in *Bline Output*.
-Works best with software or hardware TB-303 emulator, and assumes high MIDI note velocity will trigger an accent effect, and overlapping notes will play in a *mono-legato* style. Other synthesisers many produce interesting results, but polyphonic synths without a mono-legato feature likely won't sound great. 
-
-- **Device**: MIDI output device
-- **Channel**: MIDI channel. Range 1 to 16
-- **Non-Accent Velocity**: Velocity of non-accent notes. Range 0 to 127
-- **Accent Velocity**: Velocity of accented notes. Range 0 to 127
-- **PANIC**: Send *All notes off* message to selected MIDI device
+     + **Device**: MIDI output device
+     + **Channel**: MIDI channel. Range 1 to 16
+     + **Non-Accent Velocity**: Velocity of non-accent notes. Range 0 to 127
+     + **Accent Velocity**: Velocity of accented notes. Range 0 to 127
+     + **PANIC**: Send *All notes off* message to selected MIDI device
 
 ## Bline Configuration
 
