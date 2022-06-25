@@ -1,5 +1,7 @@
 ## Bline Global
 
+Global Bline pattern parameters.
+
 - **Position X**: X Coordinate on the Pattern Map. 1.0 - 5.0 range
 - **Position Y**: Y Coordinate on the Pattern Map. 1.0 - 5.0 range
 - **XY Jitter**: Master level for per-step random coordinate offset. 0.0 to 1.0 range
@@ -17,6 +19,8 @@
  
 ## Bline Note
 
+Bline *note*-channel parameters.
+
 - **Note Length**: Number of steps of channel pattern to play. Step *wrap*, so if set to eg 13, the first 13 steps of the pattern will be output, and step 1 will play at the next clock pulse. Pattern will also be reset to step 1 after the period set with the Global *Loop Length* parameter. Range 1 to 16
 - **Note Offset**: Offset channel playback position. Range 0 to 15 steps
 - **Note Jitter Scale**: Per-step random pattern-map coordinate offset scale. Allows the global *XY Jitter* offset amount to be scaled per-channel. Range 0.0 to 1.0
@@ -24,12 +28,16 @@
 
 ## Bline Octave
 
+Bline *Octave*-channel parameters.
+
 - **Octave Length**: Number of steps of channel pattern to play. Step *wrap*, so if set to eg 13, the first 13 steps of the pattern will be output, and step 1 will play at the next clock pulse. Pattern will also be reset to step 1 after the period set with the Global *Loop Length* parameter. Range 1 to 16
 - **Octave Offset**: Offset channel playback position. Range 0 to 15 steps
 - **Octave Jitter Scale**: Per-step random pattern-map coordinate offset scale. Allows the global *XY Jitter* offset amount to be scaled per-channel. Range 0.0 to 1.0
 - **Octave Freeze Position**: Freeze XY Position for this channel. Per-channel *Length*, *Offset* and *Jitter Scale* still settings are still applied. ON/OFF
 
 ## Bline Accent
+
+Bline *Accent*-channel parameters.
 
 - **Accent Density**: Density of Accent triggers output. Range 0.0 (no triggers) to 1.0 (trigger on every step)
 - **Accent Length**: Number of steps of channel pattern to play. Step *wrap*, so if set to eg 13, the first 13 steps of the pattern will be output, and step 1 will play at the next clock pulse. Pattern will also be reset to step 1 after the period set with the Global *Loop Length* parameter. Range 1 to 16
@@ -39,6 +47,8 @@
 
 ## Bline Slide
 
+Bline *Slide*-channel parameters.
+
 - **Slide Density**: Density of Slide triggers output. Range 0.0 (no triggers) to 1.0 (trigger on every step)
 - **Slide Length**: Number of steps of channel pattern to play. Step *wrap*, so if set to eg 13, the first 13 steps of the pattern will be output, and step 1 will play at the next clock pulse. Pattern will also be reset to step 1 after the period set with the Global *Loop Length* parameter. Range 1 to 16
 - **Slide Offset**: Offset channel playback position. Range 0 to 15 steps
@@ -47,6 +57,8 @@
 
 ## Bline Rest
 
+Bline *Rest*-channel parameters.
+
 - **Slide Density**: Density of Rest triggers output. Range 0.0 (no triggers) to 1.0 (trigger on every step)
 - **Slide Length**: Number of steps of channel pattern to play. Step *wrap*, so if set to eg 13, the first 13 steps of the pattern will be output, and step 1 will play at the next clock pulse. Pattern will also be reset to step 1 after the period set with the Global *Loop Length* parameter. Range 1 to 16
 - **Slide Offset**: Offset channel playback position. Range 0 to 15 steps
@@ -54,6 +66,8 @@
 - **Slide Freeze Position**: Freeze XY Position for this channel. Per-channel *Length*, *Offset* and *Jitter Scale* still settings are still applied. ON/OFF
 
 ## Bline Quantiser
+
+Bline note quantiser parameters.
 
 - **Scale**: 24 scales borrowed from Mutable Instruments. Scales
      - Chromatic
@@ -88,3 +102,9 @@
 - **Octave**: -1/0/+1
 
 ## Bline Output
+
+Select output for pattern notes. Selecting an option will reveal a group of settings for the selected output.
+
+- **Output Device**: Select pattern note output.
+     + **Internal Synth**: Internal (unconvincing) 303 emulation
+     + **MIDI Basic**: MIDI note output
