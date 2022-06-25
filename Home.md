@@ -56,7 +56,7 @@ It turns out the 303 sequencer is somewhat eccentric in operation, compared to m
 
 Emulating it would also complicate the sequencer logic considerably, so I elected to use a more conventional fixed step-length instead.
 
-The remaining step properties are:
+The remaining properties, which combine to create the MIDI note data that forms the output of each step are:
 
 1. Note
 1. Octave
