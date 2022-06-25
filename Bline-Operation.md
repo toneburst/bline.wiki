@@ -35,7 +35,7 @@ This screen contains global settings for the entire pattern.
      * RST: Master Reset. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
      * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-channel (see below)
 
-#### 3. NOTE
+#### 3. note
 
 This page contains settings for the note channel.
 
@@ -48,7 +48,7 @@ This page contains settings for the note channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 4. OCTAVE
+#### 4. octave
 
 Settings for the octave channel.
 
@@ -61,7 +61,7 @@ Settings for the octave channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 5. ACCENT
+#### 5. accent
 
 Settings for the accent channel.
 
@@ -74,7 +74,7 @@ Settings for the accent channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 6. SLIDE
+#### 6. slide
 
 Settings for the slide channel.
 
@@ -87,7 +87,7 @@ Settings for the slide channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 7. REST
+#### 7. rest
 
 Settings for the rest channel.
 
@@ -100,7 +100,7 @@ Settings for the rest channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 8. QUANTISER
+#### 8. quantiser
 
 This page contains settings for Bline's Quantiser module.
 
