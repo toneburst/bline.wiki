@@ -133,7 +133,7 @@ This page contains settings for Bline's Quantiser module.
           * Gamelan
           * Whole Tone
      * SFL: Note-index shuffle. Shuffle the order of the notes within each octave. Generate 16 different variations on the same note pattern
-   * Bottom line
+* Bottom line
      * RT: Root note of scale
      * OCT: Octave-shift
 
