@@ -106,5 +106,5 @@ Bline note quantiser parameters.
 Select output for pattern notes. Selecting an option will reveal a group of settings for the selected output.
 
 - **Output Device**: Select pattern note output.
-     + **Internal Synth**: Internal (unconvincing) 303 emulation
-     + **MIDI Basic**: MIDI note output
+     + **Internal Synth**: Internal (unconvincing) 303 emulation. See *Bline Synth* section for parameters for this output device
+     + **MIDI Basic**: MIDI note output. See *MIDI Basic* section for parameters for this output device
