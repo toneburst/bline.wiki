@@ -148,5 +148,5 @@ Scripts configuration and utility options.
           + **Start/Stop**: Start/stop playback (pattern will always start on step 1 when restarted)
 
 - **Mapping Utilities**: MIDI Controller mapping functions. See *Controller Mapping* Wiki page for more details
-     + **CClear MIDI Map**: Delete default MIDI controller map. Reload script after invoking this option
-     + **Restore MIDI Map**: Restore defaults MIDI mapping
+     + **Clear MIDI Map**: Delete default MIDI controller map. Reload script after invoking this option
+     + **Restore MIDI Map**: Restore defaults MIDI mapping. Reload script after invoking this option
