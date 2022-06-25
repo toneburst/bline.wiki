@@ -24,6 +24,12 @@
 
 ## Bline Octave
 
+- **Octave Length**: Number of steps of channel pattern to play. Step *wrap*, so if set to eg 13, the first 13 steps of the pattern will be output, and step 1 will play at the next clock pulse. Pattern will also be reset to step 1 after the period set with the Global *Loop Length* parameter. Range 1 to 16
+- **Octave Offset**: Offset channel playback position. Range 0 to 15 steps
+- **Octave Jitter Scale**: Per-step random pattern-map coordinate offset scale. Allows the global *XY Jitter* offset amount to be scaled per-channel. Range 0.0 to 1.0
+- **Octave Freeze Position**: Freeze XY Position for this channel. Per-channel *Length*, *Offset* and *Jitter Scale* still settings are still applied. On/Off 
+
+
 ## Bline Accent
 
 ## Bline Slide
