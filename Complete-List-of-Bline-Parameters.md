@@ -56,6 +56,29 @@
 ## Bline Quantiser
 
 - **Scale**: 24 scales borrowed from Mutable Instruments. Scales
-
+     - Chromatic
+     - Ionian
+     - Dorian
+     - Phrygian
+     - Lydian
+     - Mixolydian
+     - Aeolian Minor
+     - Locrian
+     - Blues Major
+     - Blues Minor
+     - Pentatonic Major
+     - Pentatonic Minor
+     - Raga Bhiarav
+     - Raga Shri
+     - Raga Rupatavi
+     - Raga Todi
+     - Raga Kaafi
+     - Raga Meg
+     - Raga Malkauns
+     - Raga Deepak
+     - Folkish
+     - Japanese
+     - Gamelan
+     - Whole Tone
 
 ## Bline Output
