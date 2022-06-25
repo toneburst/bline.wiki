@@ -116,5 +116,5 @@ Select output module for pattern notes. Selecting an option will reveal a group 
      + **Device**: MIDI output device
      + **Channel**: MIDI channel. Range 1 to 16
      + **Non-Accent Velocity**: Velocity of non-accent notes. Range 0 to 127
-     + **Acccent Velocity**: Velocity of accented notes. Range 0 to 127
+     + **Accent Velocity**: Velocity of accented notes. Range 0 to 127
      + **PANIC**: Send *All notes off* message to selected MIDI device
