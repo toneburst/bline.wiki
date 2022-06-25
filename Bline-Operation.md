@@ -22,6 +22,12 @@ Not all available parameters are exposed in the UI. Other params can be accessed
      - Slide (s) channel
      - Rest (r) channel
 - **Parameter Pages**: Displays selectable "pages" containing parameters that can be selected and edited using the Norns hardware buttons and encoders.
+- **Note-Status Bar**: Displays information about the current step. From left to right
+     - Octave (- <center> +)
+     - Note
+     - (a)ccent
+     - (s)lide
+     - (r)est
 
 ## UI Pages And Parameters
 
