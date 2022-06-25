@@ -80,5 +80,8 @@
      - Japanese
      - Gamelan
      - Whole Tone
+- **Note Scale Shuffle**: Shuffle order of notes within each octave. 16 randomly-shuffled variations
+- **Note Scale Rotate**: Progressively rotate step note values such that low notes become high and high notes become low. At centre setting, only the root note is output. Range 0.0 to 1.0
+- **Octave Scale Rotate**: Progressively rotate step octaves values such that low octaves become high and high octaves become low. At centre setting, only the middle octave is output. Range 0.0 to 1.0
 
 ## Bline Output
