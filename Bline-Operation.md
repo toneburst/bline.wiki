@@ -108,6 +108,7 @@ This page contains settings for Bline's Quantiser module.
 
 * Top line
      * SCL: Scale. 24 scales borrowed from Mutable Instruments
+          
           1. Chromatic
           2. Ionian
           3. Dorian
@@ -132,6 +133,7 @@ This page contains settings for Bline's Quantiser module.
           1. Japanese
           1. Gamelan
           1. Whole Tone
+
      * SFL: Note-index shuffle. Shuffle the order of the notes within each octave. Generate 16 different variations on the same note pattern
 * Bottom line
      * RT: Root note of scale
