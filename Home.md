@@ -84,7 +84,7 @@ For _Type 2_ channels, the simplest approach is simply to use the (quantised) we
 
 Simple is often best (and I’m not a great coder), so that’s what I decided to do!
 
-For this channel type, a “Density” parameter doesn’t make sense, but more data is processed in other ways (primarily by the Quantiser module, see below) before eventually appearing at the output.
+For this channel type, a “Density” parameter doesn’t make sense, but both Note and Octave data is processed in other ways (primarily by the Quantiser module).
 
 Incidentally, it might be argued that Note and Octave could be combined to produce an absolute note index, thus eliminating the need for one of the 5 channels. 
 
@@ -120,13 +120,16 @@ To compensate for the inherently unmusical nature of the random number-based pat
 
 ### Pattern-Length
 
-Allowing independent lengths for the channel patterns makes possible poly-metric 
+Allowing independent lengths for the channel patterns makes possible poly-metric effects where channels are able to slip out of phase with each other as the virtual "playhead" wraps back to step 1 before reaching the last step of the channel's pattern. I also added a master reset option *Loop Length* to reset all channels to step 1 after a selectable period of 0.5 to 16 bars.
 
 ### Start-Position Offset
 
+Since there is no "intuitively correct" start-point for Bline's Bassline patterns, I added a step-offset parameter for each channel to bring additional variation. There is also an option to offset the start-point of the whole pattern using the *Master Offset* parameter.
 
 ### Coordinate Freeze
 
-I will detail the exact operation of these parameters, and all the others in another section of this Wiki. Suffice to say at this point that they considerably expand the potential for carving out (or discovering) usable Bassline patterns within all this randomness.
+Since this also essentially "came for free", I added an option to freeze the XY Position of each channel to "lock in" a particular Note/Octave/Accent etc. sequence while allowing other channels to continue to navigated with the master X and Y coordinate controls. 
+
+See subsequent pages of this wiki for more details of all the parameters exposed by the script.
 
 
