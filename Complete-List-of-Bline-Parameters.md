@@ -3,7 +3,7 @@
 - **Position X**: X Coordinate on the Pattern Map. 1.0 - 5.0 range
 - **Position Y**: Y Coordinate on the Pattern Map. 1.0 - 5.0 range
 - **XY Jitter**: Master level for per-step random coordinate offset. 0.0 to 1.0 range
-- **Swap Channels**: Offset pattern data lookup indices of channels. With a setting of 1, channel 1 (note) reads data from channel 2 (octave) of the pattern data table. Indices *wrap* so that channel 6 will lookup pattern data from pattern channel 1 in the data table. 0 to 5 range
+- **Swap Channels**: Offset pattern data lookup indices of channels. With a setting of 1, channel 1 (note) reads data from channel 2 (octave) of the pattern data table. Indices *wrap* so that channel 6 will lookup pattern data from pattern channel 1 in the data table. Basically 6 variations on the pattern-map. 0 to 5 range
 - **Gate Length**: Gate-length of generates notes. 0.1 to 0.9 of 16th-note step
 - **Loop Length**: All pattern channels are reset to step 1 after this period.
      + 1/2 Bar
@@ -16,6 +16,11 @@
 - **Clock Swing**: Swing. 0.0 to 100.0% 
  
 ## Bline Note
+
+- **Note Length**: Number of steps of channel pattern to play. Step *wrap*, so if set to eg 13, the first 13 steps of the pattern will be output, and step 1 will play at the next clock pulse. Pattern will also be reset to step 1 after the period set with the Global *Loop Length* parameter. Range 1 to 16
+- **Note Offset**: Offset channel playback position. Range 0 to 15 steps
+- **Note Jitter Scale**: Per-step random pattern-map coordinate offset scale. Allows the global *XY Jitter* offset amount to be scaled per-channel. Range 0.0 to 1.0
+- **Note Freeze Position**: Freeze XY Position for this channel. Channel Length, Offset and Jitter Scale still settings are still applied. On/Off 
 
 ## Bline Octave
 
