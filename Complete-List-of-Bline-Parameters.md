@@ -111,7 +111,7 @@ Select output module for pattern notes. Selecting an option will reveal a group 
 
 ## Output Modules
 
-Per-output-type parameters.
+Parameters for output module selected in *Bline Output* group.
 
 - **Bline Synth**: Parameter group available when *Bline Synth* selected as output in *Bline Output*
 - **MIDI Basic**: Parameter group available when *MIDI Basic* selected as output in *Bline Output*
@@ -120,3 +120,7 @@ Per-output-type parameters.
      + **Non-Accent Velocity**: Velocity of non-accent notes. Range 0 to 127
      + **Accent Velocity**: Velocity of accented notes. Range 0 to 127
      + **PANIC**: Send *All notes off* message to selected MIDI device
+
+## Bline Configuration
+
+Scripts configuration and utility options.
