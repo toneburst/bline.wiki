@@ -16,13 +16,13 @@ placeholder
 
 Here is a brief rundown of the parameters exposed on the Bline screen UI pages. There's a lot of repetition, but I've included all parameters for the sake of completeness.
 
-#### 1. OVERVIEW
+### 1. overview
 
 This page shows a preview of the current state of the 5 patterns, and a visualisation of the current XY position on the Pattern Map. E2 and E3 set X and Y coordinates (not shown numerically). K2 is inactive on this page
 
 [[https://github.com/toneburst/bline/blob/main/screenshots/page_01_overview.png]]
 
-#### 2. GLOBAL
+### 2. global
 
 This screen contains global settings for the entire pattern.
 
@@ -35,7 +35,7 @@ This screen contains global settings for the entire pattern.
      * RST: Master Reset. Counters for all channels are reset to start after this period. Available lengths are 1/2 bar, 1, 2, 4, 8 and 16 bars
      * RND: Scale of per-step random coordinate offset (jitter/chaos). Can be scaled per-channel (see below)
 
-#### 3. note
+### 3. note
 
 This page contains settings for the note channel.
 
@@ -48,7 +48,7 @@ This page contains settings for the note channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 4. octave
+### 4. octave
 
 Settings for the octave channel.
 
@@ -61,7 +61,7 @@ Settings for the octave channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 5. accent
+### 5. accent
 
 Settings for the accent channel.
 
@@ -74,7 +74,7 @@ Settings for the accent channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 6. slide
+### 6. slide
 
 Settings for the slide channel.
 
@@ -87,7 +87,7 @@ Settings for the slide channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 7. rest
+### 7. rest
 
 Settings for the rest channel.
 
@@ -100,7 +100,7 @@ Settings for the rest channel.
      * LEN: Pattern length. Pattern will loop at this length, enabling poly-metric patterns to be created. Pattern will be reset to start as set by RST parameter
      * OFS: Pattern offset
 
-#### 8. quantiser
+### 8. quantiser
 
 This page contains settings for Bline's Quantiser module.
 
