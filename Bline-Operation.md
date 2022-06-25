@@ -1,3 +1,5 @@
+Key parameters have been exposed in a series of pages on the Norns display, and can be edited using the hardware's encoders and buttons.
+
 ## Basic UI Operation
 
 * E1 : Change UI page
