@@ -103,8 +103,18 @@ Bline note quantiser parameters.
 
 ## Bline Output
 
-Select output for pattern notes. Selecting an option will reveal a group of settings for the selected output.
+Select output module for pattern notes. Selecting an option will reveal a group of settings for the selected output.
 
 - **Output Device**: Select pattern note output.
      + **Internal Synth**: Internal (unconvincing) 303 emulation. See *Bline Synth* section for parameters for this output device
      + **MIDI Basic**: MIDI note output. See *MIDI Basic* section for parameters for this output device
+
+## Output Modules
+
+- **Bline Synth**
+- **MIDI Basic**
+     + **Device**: MIDI output device
+     + **Channel**: MIDI channel. Range 1 to 16
+     + **Non-Accent Velocity**: Velocity of non-accent notes. Range 0 to 127
+     + **Acccent Velocity**: Velocity of accented notes. Range 0 to 127
+     + **PANIC**: Send *All notes off* message to selected MIDI device
