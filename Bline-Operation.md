@@ -12,7 +12,16 @@ Not all available parameters are exposed in the UI. Other params can be accessed
 
 ## Bline Display Parameter Page Anatomy
 
-placeholder
+[[https://github.com/toneburst/bline/blob/main/screenshots/page_01_overview.png]]
+
+- **Top Bar**: Script title and current tempo
+- **Pattern Display**: Displays values for 5 pattern channels on the left of the display
+     - Note (n) channel
+     - Octave (o) channel
+     - Accent (a) channel
+     - Slide (s) channel
+     - Rest (r) channel
+- **Parameter Pages**: Displays selectable "pages" containing parameters that can be selected and edited using the Norns hardware buttons and encoders.
 
 ## UI Pages And Parameters
 
