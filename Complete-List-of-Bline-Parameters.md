@@ -139,3 +139,14 @@ Parameters for output module selected in *Bline Output* group.
 ## Bline Configuration
 
 Scripts configuration and utility options.
+
+- **UI Options**:
+
+     + **K3 Function**: Assign function to Norns hardware K3 button
+          + **None**: K3 inactive
+          + **Reset**: Reset whole pattern to first step on next clock pulse
+          + **Start/Stop**: Start/stop playback (pattern will always start on step 1 when restarted)
+
+- **Mapping Utilities**: MIDI Controller mapping functions. See *Controller Mapping* Wiki page for more details
+     + **CClear MIDI Map**: Delete default MIDI controller map. Reload script after invoking this option
+     + **Restore MIDI Map**: Restore defaults MIDI mapping
