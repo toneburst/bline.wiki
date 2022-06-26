@@ -149,4 +149,4 @@ Scripts configuration and utility options.
 
 - **Mapping Utilities**: MIDI Controller mapping functions. See *Controller Mapping* Wiki page for more details
      + **Clear MIDI Map**: Delete default MIDI controller map. Reload script after invoking this option
-     + **Restore MIDI Map**: Restore defaults MIDI mapping. Reload script after invoking this option
+     + **Restore MIDI Map**: Restore default MIDI mapping. Reload script after invoking this option
