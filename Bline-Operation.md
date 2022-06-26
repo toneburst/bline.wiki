@@ -15,14 +15,14 @@ Not all available parameters are exposed in the UI. Other params can be accessed
 [[https://github.com/toneburst/bline/blob/main/screenshots/display_anatomy.png]]
 
 - ![#f03c15](https://via.placeholder.com/15/cc6666/cc6666.png) **Top Bar**: Script title and current tempo
-- ![#f03c15](https://via.placeholder.com/15/00ff00/00ff00.png) **Pattern Display**: Displays values for 5 pattern channels on the left of the display
+- ![#f03c15](https://via.placeholder.com/15/33cc99/33cc99.png) **Pattern Display**: Displays values for 5 pattern channels on the left of the display
      - Note (n) channel
      - Octave (o) channel
      - Accent (a) channel
      - Slide (s) channel
      - Rest (r) channel
-- ![#f03c15](https://via.placeholder.com/15/0000ff/0000ff.png) **Parameter Pages**: Displays selectable "pages" containing parameters that can be selected and edited using the Norns hardware buttons and encoders.
-- ![#f03c15](https://via.placeholder.com/15/ffff00/ffff00.png) **Note-Status Bar**: Displays information about the current step. From left to right
+- ![#f03c15](https://via.placeholder.com/15/6666ff/6666ff.png) **Parameter Pages**: Displays selectable "pages" containing parameters that can be selected and edited using the Norns hardware buttons and encoders.
+- ![#f03c15](https://via.placeholder.com/15/ffff66/ffff66.png) **Note-Status Bar**: Displays information about the current step. From left to right
      - Octave (low (-), centre, high (+))
      - Note
      - (a)ccent
