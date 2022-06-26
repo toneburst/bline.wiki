@@ -2,11 +2,11 @@ Key parameters have been exposed in a series of pages on the Norns display, and 
 
 ## Basic UI Operation
 
-* E1 : Change UI page
-* E2 : Edit Param 1
-* E3 : Edit Param 2
-* K2 : Toggle Param group
-* K3 : Assignable in Menu (unassigned by default)
+* **E1**: Change UI page
+* **E2**: Edit Param 1
+* **E3**: Edit Param 2
+* **K2**: Toggle Param group
+* **K3**: Assignable in Menu (unassigned by default)
 
 Not all available parameters are exposed in the UI. Other params can be accessed from the Norns Menu and (ideally) mapped to a MIDI controller (details below).
 
