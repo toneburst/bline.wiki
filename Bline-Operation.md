@@ -14,7 +14,7 @@ Not all available parameters are exposed in the UI. Other params can be accessed
 
 [[https://github.com/toneburst/bline/blob/main/screenshots/display_anatomy.png]]
 
-- ![#f03c15](https://via.placeholder.com/15/f03c15/f03c15.png) **Top Bar**: Script title and current tempo
+- ![#f03c15](https://via.placeholder.com/15/cc6666/cc6666.png) **Top Bar**: Script title and current tempo
 - ![#f03c15](https://via.placeholder.com/15/00ff00/00ff00.png) **Pattern Display**: Displays values for 5 pattern channels on the left of the display
      - Note (n) channel
      - Octave (o) channel
