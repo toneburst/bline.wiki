@@ -136,4 +136,13 @@ The Grids Eurorack module features a "Chaos" parameter that adds per-step random
 
 See subsequent pages of this wiki for more details of all the parameters exposed by the script.
 
+## Roadmap For Future Development
+
+There are a few features left on my list that I'd like to implement in the future. This is a spare-time project, though, and I'm very much an enthusiastic amateur when it comes to programming, so no guarantees these will ever see the light of day.
+
+
+
+
+https://img.shields.io/github/forks/toneburst/bline
+
 
