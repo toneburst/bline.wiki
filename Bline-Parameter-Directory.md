@@ -1,4 +1,6 @@
-## Bline Global
+Bline parameters are divided into groups. Below is a complete list of all parameters and their purpose.
+
+## Bline Global. 
 
 Global Bline pattern parameters.
 
