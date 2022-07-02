@@ -146,6 +146,8 @@ See subsequent pages of this wiki for more details of all the parameters exposed
 - [ ] Arc support for key params
 - [ ] Preset system (instant save/recall)
 - [ ] MIDI file export
+- [ ] TouchOSC template
+- [ ] MIDI controller feedback for eg FaderFox EC4
 
 This is a personal spare-time project, and I'm a hobbyist programmer, so no guarantees all (or indeed *any*) of these additional features will be implemented.
 
