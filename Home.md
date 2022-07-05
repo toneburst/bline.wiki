@@ -136,7 +136,7 @@ The Grids Eurorack module features a "Chaos" parameter that adds per-step random
 
 See subsequent pages of this wiki for more details of all the parameters exposed by the script.
 
-## Roadmap for future development
+## Roadmap For Future Development
 
 - [ ] Additional output modes
 - [ ] Updated Quantiser module
