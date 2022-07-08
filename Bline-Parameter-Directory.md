@@ -113,7 +113,7 @@ Select output module for pattern notes. Selecting an option will reveal a group 
 
 ## Output Modules
 
-Parameters for output module selected in *Bline Output* group.
+Parameters for current output modules (selected in *Bline Output* group, as above).
 
 - **Bline Synth**: All parameters operate in 0.0 to 127.0 range.
 
@@ -137,6 +137,15 @@ Parameters for output module selected in *Bline Output* group.
      + **Non-Accent Velocity**: Velocity of non-accent notes. Range 0 to 127
      + **Accent Velocity**: Velocity of accented notes. Range 0 to 127
      + **PANIC**: Send *All notes off* message to selected MIDI device
+
+## Bline FX
+
+Audio FX parameters. Currently Bline has a single audio effect - a stereo "ping-pong" delay created with Softcut.
+
+     + **Delay Level ADC:** FX level for audio input
+     + **Delay Level ADC:** FX level Bline builtin bassline synth engine
+     + **Delay Time:** Softcut delay time
+     + **Delay Feedback:** Softcut delay feedback
 
 ## Bline Configuration
 
