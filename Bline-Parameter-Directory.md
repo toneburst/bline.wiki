@@ -142,10 +142,10 @@ Parameters for current output modules (selected in *Bline Output* group, as abov
 
 Audio FX parameters. Currently Bline has a single audio effect - a stereo "ping-pong" delay created with Softcut.
 
-     + **Delay Level ADC:** FX level for audio input
-     + **Delay Level ADC:** FX level Bline builtin bassline synth engine
-     + **Delay Time:** Softcut delay time
-     + **Delay Feedback:** Softcut delay feedback
+- **Delay Level ADC:** FX level for audio input
+- **Delay Level ADC:** FX level Bline builtin bassline synth engine
+- **Delay Time:** Softcut delay time
+- **Delay Feedback:** Softcut delay feedback
 
 ## Bline Configuration
 
