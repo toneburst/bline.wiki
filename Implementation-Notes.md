@@ -1,1 +1,1 @@
-Placeholder.
+Notes on the implementation of the script in Lua and SuperCollider.
