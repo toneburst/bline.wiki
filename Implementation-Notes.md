@@ -1,1 +1,1 @@
-Notes on the implementation of the script in Lua and SuperCollider.
+Notes on the implementation of the Bline script in Lua and SuperCollider.
