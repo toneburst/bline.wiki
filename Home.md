@@ -148,7 +148,7 @@ Since the LC XL has 8 of these “channel strips”, there were enough controls 
 
 I was also able to map 4 parameters of the internal bass synth engine to the final controller channel strip.
 
-See (Bline Parameter Mapping)[https://github.com/toneburst/bline/wiki/Bline-Parameter-Mapping] page for more details.
+See [Bline Parameter Mapping](https://github.com/toneburst/bline/wiki/Bline-Parameter-Mapping) page for more details.
 
 ## Roadmap For Future Development
 
