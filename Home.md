@@ -150,6 +150,8 @@ I was also able to map 4 parameters of the internal bass synth engine to the fin
 
 ## Roadmap For Future Development
 
+In no particular order:
+
 - [ ] Additional output modes
 - [ ] Updated Quantiser module
 - [ ] Additional assignable functions for K3
