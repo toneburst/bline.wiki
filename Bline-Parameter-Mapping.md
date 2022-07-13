@@ -7,3 +7,5 @@ While developing the script, I used a Novation Launch Control XL. This proved to
 Since the LC XL has 8 of these “channel strips”, there were enough controls left for mapping to the principle Global and Quantiser parameters.
 
 I was also able to map 4 parameters of the internal bass synth engine to the final controller channel strip.
+
+More Info to follow.
