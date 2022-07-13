@@ -160,6 +160,8 @@ I was also able to map 4 parameters of the internal bass synth engine to the fin
 - [ ] MIDI file export
 - [ ] TouchOSC template
 - [ ] MIDI controller feedback for eg FaderFox EC4
+- [ ] LFOs
+- [ ] Do something with the unused 6th channel
 
 This is a personal spare-time project, and I'm a hobbyist programmer, so no guarantees all (or indeed *any*) of these additional features will be implemented.
 
